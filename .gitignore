@@ -1,0 +1,37 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+venv/
+env/
+.venv/
+
+# --- 运行时产物 / 缓存（含大模型响应轨迹，勿提交） ---
+data/judge_cache/
+data/reference_api/
+results/
+*.miora
+
+# --- 密钥与本地配置 ---
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# --- 竞赛 / 平台专属（暂不开源） ---
+verify_online.py
+defend-online.py
+
+# --- 编辑器与系统 ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
